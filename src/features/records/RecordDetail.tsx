@@ -11,7 +11,7 @@ const labels: Record<string, string> = {
   observacion: 'Observación', condiciones_entrega: 'Condiciones de entrega',
   condiciones_pago: 'Condiciones de pago', condiciones: 'Condiciones',
   subtotal: 'Subtotal', igv: 'IGV', total: 'Total', moneda: 'Moneda',
-  elaborado_por: 'Elaborado por', aprobado_por: 'Aprobado por',
+  elaborado_por: 'Elaborado por', motivo_rechazo: 'Motivo del rechazo', aprobado_por: 'Aprobado por',
 }
 
 const summaryKeys = Object.keys(labels)
